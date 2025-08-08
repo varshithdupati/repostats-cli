@@ -3,3 +3,4 @@
 ## 2025-08-01 to 2025-08-06
 - Built initial CLI parser, tests, automation, and docs.
 - refactor: clean analyzer API boundaries (day 7)
+- test: expand CLI parsing regression coverage (day 8)
