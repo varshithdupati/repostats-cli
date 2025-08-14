@@ -9,3 +9,4 @@
 - feat: polish sample output readability (day 11)
 - fix: improve parser edge-case handling (day 12)
 - refactor: clean analyzer API boundaries (day 13)
+- test: expand CLI parsing regression coverage (day 14)
