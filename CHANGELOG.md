@@ -10,3 +10,4 @@
 - fix: improve parser edge-case handling (day 12)
 - refactor: clean analyzer API boundaries (day 13)
 - test: expand CLI parsing regression coverage (day 14)
+- docs: clarify command usage and examples (day 15)
