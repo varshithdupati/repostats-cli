@@ -13,3 +13,4 @@
 - docs: clarify command usage and examples (day 15)
 - chore: tidy maintenance notes and metadata (day 16)
 - feat: polish sample output readability (day 17)
+- fix: improve parser edge-case handling (day 18)
