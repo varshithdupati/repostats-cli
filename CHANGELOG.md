@@ -18,3 +18,4 @@
 - test: expand CLI parsing regression coverage (day 20)
 - docs: clarify command usage and examples (day 21)
 - chore: tidy maintenance notes and metadata (day 22)
+- feat: polish sample output readability (day 23)
