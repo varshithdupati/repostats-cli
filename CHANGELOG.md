@@ -23,3 +23,4 @@
 - refactor: clean analyzer API boundaries (day 25)
 - test: expand CLI parsing regression coverage (day 26)
 - docs: clarify command usage and examples (day 27)
+- chore: tidy maintenance notes and metadata (day 28)
