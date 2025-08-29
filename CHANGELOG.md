@@ -24,3 +24,4 @@
 - test: expand CLI parsing regression coverage (day 26)
 - docs: clarify command usage and examples (day 27)
 - chore: tidy maintenance notes and metadata (day 28)
+- feat: polish sample output readability (day 29)
