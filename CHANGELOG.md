@@ -26,3 +26,4 @@
 - chore: tidy maintenance notes and metadata (day 28)
 - feat: polish sample output readability (day 29)
 - fix: improve parser edge-case handling (day 30)
+- refactor: clean analyzer API boundaries (day 31)
