@@ -1,4 +1,4 @@
-# RepoStats CLI (August 2025)
+# RepoStats CLI
 
 Go CLI showcase that parses service logs and summarizes operational signals.
 
